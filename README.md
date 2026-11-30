@@ -1,71 +1,65 @@
 <h1 align="center">Anshul Shukla</h1>
-<h3 align="center">Security Operations • Infrastructure • Cloud Security</h3>
+<p align="center"><strong>NOC Engineer | Security Operations | Infrastructure Monitoring</strong></p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/nshul17"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/Lousy_Cake"><img src="https://img.shields.io/badge/X-Follow-000000?logo=x&logoColor=white" alt="X"></a>
-  <a href="https://github.com/LousyCake"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/nshul17">LinkedIn</a> ·
+  <a href="https://github.com/LousyCake">GitHub</a>
 </p>
 
----
+## Profile
 
-## About
+NOC Engineer working in 24×7 production operations for enterprise messaging platforms. My work focuses on infrastructure and service monitoring, log analysis, incident investigation, operational automation, and production reliability.
 
-I am focused on building practical skills and tools across **security operations, infrastructure monitoring, incident investigation, and cloud security**.
+I am building toward Security Operations and cloud security roles, with a practical foundation in Linux, networking, observability, containers, and scripting.
 
-My interests include understanding how production systems behave, investigating operational and security signals in logs, improving visibility, and automating repetitive workflows. I use this profile to document projects, experiments, technical notes, and continuous learning.
+## Experience
 
-## Areas of focus
+**NOC Engineer — Future Communications India**  
+*April 2026 – Present*
 
-- Security monitoring, alert triage, and incident investigation
-- Log analysis and observability
-- Linux and Windows system administration
-- Network fundamentals, DNS, TCP/IP, VPNs, and firewalls
-- Messaging and application infrastructure
-- Containerization and deployment fundamentals
-- Cloud security concepts and identity/access management
-- Python and shell scripting for operational automation
+- Monitor 20+ production servers supporting bulk SMS, OTP, and transactional messaging services.
+- Investigate service and delivery incidents across RabbitMQ, Kannel, SMPP, IIS, Docker, Kubernetes, MySQL, and MSSQL environments.
+- Use Grafana, Elasticsearch, and Kibana for monitoring, log analysis, traffic investigation, and troubleshooting.
+- Trace transactions, investigate DLR failures and abnormal traffic patterns, and document incidents, evidence, escalations, and root-cause findings through Redmine.
+- Build Python and Bash automation for health checks, log collection, and reporting, saving approximately 8 hours of manual work per week.
+- Use GitHub Actions for configuration rollouts across environments.
 
-## Technologies and tools
+**Full Stack Developer Intern — Webstack Academy**  
+*July 2024 – September 2024*
 
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white" alt="Bash">
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white" alt="Grafana">
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?logo=elasticsearch&logoColor=white" alt="Elasticsearch">
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white" alt="RabbitMQ">
-  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
-</p>
+- Developed Munchix, a full-stack application using React, Node.js, Express, MongoDB, and REST APIs.
 
-## Selected projects
+## Technical Skills
 
-| Project | Overview |
+- **Operations & Observability:** Grafana, Elasticsearch, Kibana, Redmine, log analysis, incident handling
+- **Infrastructure:** Linux, Windows Server, Docker, Kubernetes, RabbitMQ, Kannel, IIS
+- **Networking & Data:** TCP/IP, DNS, SMPP, MySQL, MSSQL
+- **Automation & Development:** Python, Bash, Git, GitHub Actions, JavaScript, React, Node.js
+- **Cloud Security:** Azure security concepts and identity/access controls (AZ-500 certified knowledge)
+
+## Certifications
+
+- Microsoft Certified: Azure Security Engineer Associate (AZ-500), 2026
+- Microsoft Certified: Azure Fundamentals (AZ-900), 2026
+- Cybersecurity Certification — IIT Guwahati, 2026
+
+## Selected Work
+
+| Project | Focus |
 |---|---|
-| [ReconFlow-V1](https://github.com/LousyCake/ReconFlow-V1) | Security reconnaissance application; implementation and security boundaries are being reviewed and refined. |
-| [CyberSecurity_Projects](https://github.com/LousyCake/CyberSecurity_Projects) | Cybersecurity learning projects and documentation covering password security, governance, hardening, and SIEM concepts. |
-| [YTStatsAnalyzerGo](https://github.com/LousyCake/YTStatsAnalyzerGo) | Go application for retrieving YouTube channel/video statistics and exporting analysis to CSV. |
-| [Munchix](https://github.com/LousyCake/Munchix) | Full-stack application project. |
+| [CyberSecurity Projects](https://github.com/LousyCake/CyberSecurity_Projects) | Security learning projects, password security, governance, and hardening documentation |
+| [ReconFlow-V1](https://github.com/LousyCake/ReconFlow-V1) | Security reconnaissance application; review its README for scope, limitations, and authorized-use guidance |
+| [Python Projects](https://github.com/LousyCake/Python-Projects) | Consolidated Python applications, GUI projects, and numerical-methods coursework |
+| [Munchix](https://github.com/LousyCake/Munchix) | Full-stack application built during a developer internship |
+| [ELK Security Monitoring Lab](https://github.com/LousyCake/CyberSecurity_Projects) | Self-hosted log monitoring and SOC practice documented in the cybersecurity portfolio |
 
-## Currently exploring
+## Current Learning Focus
 
-- SIEM workflows, detection logic, and KQL
-- Endpoint security and incident response
-- Cloud security controls and identity governance
-- Infrastructure observability and reliability
-- Secure automation and practical security tooling
+- SIEM detection engineering and KQL
+- Endpoint monitoring and incident response
+- MITRE ATT&CK-based detection analysis
+- Azure security implementation and automation
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LousyCake&show_icons=true&theme=transparent&hide_border=true" alt="GitHub statistics">
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LousyCake&layout=compact&theme=transparent&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center"><i>Building, learning, documenting, and improving — one project at a time.</i></p>
+*This profile distinguishes production experience, project work, and certification-based knowledge. Tools listed under cloud security are not presented as production hands-on experience.*
